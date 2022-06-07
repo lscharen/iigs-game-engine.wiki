@@ -1,15 +1,3 @@
-
-<style>
-  h2 { font-family: helvetica, sans-serif; }
-  table.intro {
-    font-size: smaller;
-    border-spacing: 0;
-  }
-th {
-   text-align: left;
-}
-</style>
-
 <h2>GTE Tool Set Routines</h2>
 <p>To introduce you to the capabilities of the GTE Tool Set the routines are grouped by function and briefly described in Table 1. These routines are described in detail later where they are separated into housekeeping routines (discussed in routine number order) and the rest of the GTE Tool Set routines (discussed in alphabetical order).</p>
 
